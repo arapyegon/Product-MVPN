@@ -1,0 +1,8 @@
+package com.example.productmvpn.models
+
+data  class User(
+    var fullname:String="",
+    var email:String="",
+    var password:String="",
+    var userId:String="",
+)
